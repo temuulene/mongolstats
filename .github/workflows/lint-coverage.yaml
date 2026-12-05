@@ -45,6 +45,7 @@ jobs:
             any::lintr,
             any::covr,
             any::testthat,
+            any::xml2,
             local::.
           needs: check
 
@@ -62,9 +63,19 @@ jobs:
           if (!requireNamespace('covr', quietly = TRUE)) install.packages('covr')
           cov <- covr::package_coverage()
           print(cov)
+          covr::to_cobertura(cov)
           pct <- covr::percent_coverage(cov)
           cat(sprintf("Total coverage: %.1f%%\n", pct))
           # Live-API tests skip here (NOT_CRAN is empty); the gate applies to
           # the offline and recorded-fixture tests alone.
           if (pct < 80) stop(sprintf("Coverage %.1f%% is below the 80%% minimum", pct), call. = FALSE)
         shell: Rscript {0}
+
+      - name: Upload coverage to Codecov
+        uses: codecov/codecov-action@v7
+        with:
+          fail_ci_if_error: ${{ secrets.CODECOV_TOKEN != '' }}
+          files: ./cobertura.xml
+          plugins: noop
+          disable_search: true
+          token: ${{ secrets.CODECOV_TOKEN }}
