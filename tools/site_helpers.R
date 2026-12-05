@@ -151,6 +151,29 @@ check_site_links <- function(directory) {
   length(pages)
 }
 
+# pkgdown::build_404() rewrites <script> src attributes with url_absolute() even
+# on inline scripts lacking src, producing src=".../NA" (e.g. for gtag.js).
+clean_inline_script_src <- function(directory) {
+  path <- file.path(directory, "404.html")
+  if (!file.exists(path)) {
+    return(invisible(FALSE))
+  }
+  doc <- xml2::read_html(path)
+  scripts <- xml2::xml_find_all(doc, "//script[@src]")
+  fixed <- FALSE
+  for (script in scripts) {
+    src <- xml2::xml_attr(script, "src")
+    if (grepl("/NA$", src) && nzchar(trimws(xml2::xml_text(script)))) {
+      xml2::xml_set_attr(script, "src", NULL)
+      fixed <- TRUE
+    }
+  }
+  if (fixed) {
+    xml2::write_html(doc, path)
+  }
+  invisible(fixed)
+}
+
 check_plot_label_bounds <- function(directory) {
   number_pattern <- "[-+]?(?:[0-9]+(?:[.][0-9]*)?|[.][0-9]+)(?:[eE][-+]?[0-9]+)?"
   number <- function(value, default = NULL) {

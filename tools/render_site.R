@@ -26,6 +26,7 @@ build_package_site <- function(
     new_process = FALSE,
     lazy = FALSE
   )
+  clean_inline_script_src(destination)
   build_development_aliases(destination)
   build_mongolian_site(root, file.path(destination, "mn"))
   embed_plot_fonts(destination, root)
