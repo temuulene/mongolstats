@@ -12,6 +12,9 @@ template:
     bg: "#ffffff"
     fg: "#212529"
     enable-dark-mode: true
+  params:
+    ganalytics: G-7N8W68WTVY
+    google_site_verification: E4oNEvYpgLV0MlKdKkeb48d4Fg1Rbsi1KqgEwKi-PYg
 url: https://temuulene.github.io/mongolstats/
 development:
   mode: release
