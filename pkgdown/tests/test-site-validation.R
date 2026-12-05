@@ -79,3 +79,26 @@ testthat::test_that("English home prose excludes the explicit language switch", 
     fixed = TRUE
   )
 })
+
+testthat::test_that("clean_inline_script_src strips bogus /NA src from inline 404 scripts", {
+  site <- withr::local_tempdir()
+  writeLines(
+    paste0(
+      "<html><head>",
+      '<script async src="https://www.googletagmanager.com/gtag/js?id=G-TEST"></script>',
+      '<script src="https://temuulene.github.io/mongolstats/NA">window.dataLayer = [];</script>',
+      "</head><body><main><h1>404</h1></main></body></html>"
+    ),
+    file.path(site, "404.html")
+  )
+  helpers <- site_helpers()
+  testthat::expect_true(helpers$clean_inline_script_src(site))
+  testthat::expect_equal(helpers$check_site_links(site), 1L)
+  doc <- xml2::read_html(file.path(site, "404.html"))
+  scripts <- xml2::xml_find_all(doc, "//script")
+  testthat::expect_equal(
+    xml2::xml_attr(scripts[[1]], "src"),
+    "https://www.googletagmanager.com/gtag/js?id=G-TEST"
+  )
+  testthat::expect_true(is.na(xml2::xml_attr(scripts[[2]], "src")))
+})
