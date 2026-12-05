@@ -12,9 +12,9 @@
 <link rel="manifest" href="../site.webmanifest">
 <script src="../deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <link href="../deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet">
-<script src="../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../deps/Inter-0.4.10/font.css" rel="stylesheet">
-<link href="../deps/JetBrains_Mono-0.4.10/font.css" rel="stylesheet">
-<link href="../deps/Inter_Tight-0.4.10/font.css" rel="stylesheet">
+<script src="../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../deps/Inter-0.5.0/font.css" rel="stylesheet">
+<link href="../deps/JetBrains_Mono-0.5.0/font.css" rel="stylesheet">
+<link href="../deps/Inter_Tight-0.5.0/font.css" rel="stylesheet">
 <link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
 <script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../pkgdown.js"></script><meta property="og:title" content="Өөрчлөлтийн түүх">
@@ -292,7 +292,7 @@
 <li>Кэшийн тест хэрэглэгчийн жинхэнэ кэшийн хавтаст бичих, түүнийг цэвэрлэхээ болив. Кэшийн багц байхгүй бол алгасаж, <code><a href="https://rdrr.io/r/base/tempfile.html" class="external-link">tempdir()</a></code> доторх түр хавтас ашиглана. Өмнө нь CRAN дээр ажиллаж <code>rappdirs::user_cache_dir("mongolstats")</code>-д хүрдэг байв.</li>
 <li>
 <code><a href="../reference/nso_cache_enable.html">nso_cache_enable()</a></code> жишээ нь memoise/cachem/rappdirs суулгасан үед л ажиллана.</li>
-<li>Сүлжээ шаарддаг жишээг <code><a href="https://jeroen.r-universe.dev/curl/reference/nslookup.html" class="external-link">curl::has_internet()</a></code>-оос гадна <code>NOT_CRAN</code>-ээр хамгаалав. Иймээс CRAN шалгалтын үед бодит PXWeb API-д хандахгүй. Каталогийг бүхэлд нь шалгадаг <code><a href="../reference/nso_rebuild_px_index.html">nso_rebuild_px_index()</a></code> жишээг <code>\dontrun{}</code>-д оруулав.</li>
+<li>Сүлжээ шаарддаг жишээг <code><a href="https://rdrr.io/pkg/curl/man/nslookup.html" class="external-link">curl::has_internet()</a></code>-оос гадна <code>NOT_CRAN</code>-ээр хамгаалав. Иймээс CRAN шалгалтын үед бодит PXWeb API-д хандахгүй. Каталогийг бүхэлд нь шалгадаг <code><a href="../reference/nso_rebuild_px_index.html">nso_rebuild_px_index()</a></code> жишээг <code>\dontrun{}</code>-д оруулав.</li>
 <li>
 <code>inst/extdata/air_monthly_cached.csv</code>-ийг gzip-ээр шахсанаар (6.4 Mb-аас 0.3 Mb) суулгасан багцын хэмжээ CRAN-ийн босгоос үлэмж багасав. <code><a href="https://rdrr.io/r/utils/read.table.html" class="external-link">read.csv()</a></code> автоматаар задлах бөгөөд зөвхөн зааврын файл үүнийг ашиглаж байв.</li>
 </ul>

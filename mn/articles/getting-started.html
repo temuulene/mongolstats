@@ -12,9 +12,9 @@
 <link rel="manifest" href="../site.webmanifest">
 <script src="../deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <link href="../deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet">
-<script src="../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../deps/Inter-0.4.10/font.css" rel="stylesheet">
-<link href="../deps/JetBrains_Mono-0.4.10/font.css" rel="stylesheet">
-<link href="../deps/Inter_Tight-0.4.10/font.css" rel="stylesheet">
+<script src="../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../deps/Inter-0.5.0/font.css" rel="stylesheet">
+<link href="../deps/JetBrains_Mono-0.5.0/font.css" rel="stylesheet">
+<link href="../deps/Inter_Tight-0.5.0/font.css" rel="stylesheet">
 <link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
 <script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../pkgdown.js"></script><meta property="og:title" content="Эхлэх нь">
@@ -140,7 +140,7 @@
 <span><span class="co">#&gt;   dim    code  is_time n_values codes             </span></span>
 <span><span class="co">#&gt;   <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>  <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span> <span style="color: #949494; font-style: italic;">&lt;lgl&gt;</span>      <span style="color: #949494; font-style: italic;">&lt;int&gt;</span> <span style="color: #949494; font-style: italic;">&lt;list&gt;</span>            </span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;">1</span> Region Бүс   FALSE         28 <span style="color: #949494;">&lt;tibble [28 × 3]&gt;</span> </span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;">2</span> Month  Сар   TRUE         128 <span style="color: #949494;">&lt;tibble [128 × 3]&gt;</span></span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;">2</span> Month  Сар   TRUE         130 <span style="color: #949494;">&lt;tibble [130 × 3]&gt;</span></span></span>
 <span></span>
 <span><span class="co"># Хамгийн эрт үеэс нь огноотой нь жагсаана. Сарын нэр "YYYY-MM";</span></span>
 <span><span class="co"># код нь хамгийн сүүлийн сараас ("0") ухарч тоолдог тул үеийг нэрээр сонгоно.</span></span>
@@ -149,14 +149,14 @@
 <span><span class="co">#&gt; <span style="color: #949494;"># A tibble: 6 × 4</span></span></span>
 <span><span class="co">#&gt;   code  label   date       frequency</span></span>
 <span><span class="co">#&gt;   <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span> <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;date&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>    </span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;">1</span> 13    2016-01 2016-01-01 month    </span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;">2</span> 14    2016-02 2016-02-01 month    </span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;">3</span> 15    2016-03 2016-03-01 month    </span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;">4</span> 16    2016-04 2016-04-01 month    </span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;">5</span> 17    2016-05 2016-05-01 month    </span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;">6</span> 18    2016-06 2016-06-01 month</span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;">1</span> 15    2016-01 2016-01-01 month    </span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;">2</span> 16    2016-02 2016-02-01 month    </span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;">3</span> 17    2016-03 2016-03-01 month    </span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;">4</span> 18    2016-04 2016-04-01 month    </span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;">5</span> 19    2016-05 2016-05-01 month    </span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;">6</span> 20    2016-06 2016-06-01 month</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/range.html" class="external-link">range</a></span><span class="op">(</span><span class="va">months</span><span class="op">$</span><span class="va">label</span><span class="op">)</span></span>
-<span><span class="co">#&gt; [1] "2016-01" "2026-08"</span></span></code></pre></div>
+<span><span class="co">#&gt; [1] "2016-01" "2026-10"</span></span></code></pre></div>
 </div>
 <div class="section level3">
 <h3 id="step-4-fetch-data">Алхам 4: өгөгдөл татах<a class="anchor" aria-label="Хэсгийн холбоос" href="#step-4-fetch-data"></a>
