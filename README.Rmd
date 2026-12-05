@@ -24,8 +24,14 @@ knitr::opts_chunk$set(
 <p class="language-switch"><a href="https://temuulene.github.io/mongolstats/mn/" lang="mn" hreflang="mn">Монгол хэлээр</a></p>
 
 <!-- badges: start -->
+[![CRAN status](https://www.r-pkg.org/badges/version/mongolstats)](https://CRAN.R-project.org/package=mongolstats)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/license/mit/)
 [![R-CMD-check](https://github.com/temuulene/mongolstats/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/temuulene/mongolstats/actions/workflows/R-CMD-check.yaml)
-[![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
+[![Lint and Coverage](https://github.com/temuulene/mongolstats/actions/workflows/lint-coverage.yaml/badge.svg)](https://github.com/temuulene/mongolstats/actions/workflows/lint-coverage.yaml)
+[![Codecov test coverage](https://codecov.io/gh/temuulene/mongolstats/graph/badge.svg)](https://app.codecov.io/gh/temuulene/mongolstats)
+[![The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
+[![Monthly Downloads](https://cranlogs.r-pkg.org/badges/mongolstats)](https://CRAN.R-project.org/package=mongolstats)
+[![Total Downloads](https://cranlogs.r-pkg.org/badges/grand-total/mongolstats)](https://CRAN.R-project.org/package=mongolstats)
 <!-- badges: end -->
 
 **mongolstats** is your gateway to the [National Statistics Office of Mongolia (NSO)](https://data.1212.mn/). Access official data, analyze economic trends, and map regional statistics—all from within R.
