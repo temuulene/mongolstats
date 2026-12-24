@@ -36,6 +36,9 @@
 # Remember the newest session cookie of a table response, or that the server
 # sets none.
 .px_keep_session_cookie <- function(resp, lang = .px_lang()) {
+  # Let a failed request raise here, not in the tryCatch() below, where it
+  # would count as "no cookie" for the rest of the session
+  force(resp)
   key <- .px_cookie_key(lang)
   header <- tryCatch(
     httr2::resp_header(resp, "set-cookie"),

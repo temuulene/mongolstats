@@ -172,6 +172,18 @@ test_that("nso_variables() keeps one row per value when metadata is irregular", 
     )
   })
   expect_equal(nso_variables("T")$scr_eng, c("u", "u2", "r"))
+
+  # English labels that do not align with their codes are missing too
+  local_mocked_bindings(.px_table_meta = function(...) {
+    list(
+      meta = list(variables = list(list(
+        code = "B", text = "B", values = list("0", "1"), valueTexts = list("u")
+      ))),
+      row = tibble::tibble(px_path = "x", px_file = "T.px")
+    )
+  })
+  expect_equal(nso_variables("T")$itm_id, c("0", "1"))
+  expect_equal(nso_variables("T")$scr_eng, c(NA_character_, NA_character_))
 })
 
 test_that("a value selected by code and by label is requested once", {

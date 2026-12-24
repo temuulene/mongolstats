@@ -417,3 +417,65 @@ test_that("an unreadable table description leaves no session cookie behind", {
   expect_error(.px_meta("A", "T1.px", "en"))
   expect_null(.mongolstats_px_env$cookies)
 })
+
+test_that("the session cookie is requested only when no response has set it", {
+  # With the disk cache on, a description can arrive without a response
+  sent <- local_table_server()
+  expect_equal(.px_session_cookie("A", "T1.px", "en"), "rxid=abc")
+  expect_equal(.px_session_cookie("A", "T1.px", "en"), "rxid=abc")
+  expect_equal(sent$log, "GET en")
+})
+
+test_that("a server without session cookies is asked once", {
+  local_table_server()
+  asked <- 0
+  local_mocked_bindings(.nso_perform = function(...) {
+    asked <<- asked + 1
+    httr2::response(body = charToRaw("{}"))
+  })
+  expect_null(.px_session_cookie("A", "T1.px", "en"))
+  expect_null(.px_session_cookie("A", "T1.px", "en"))
+  expect_equal(asked, 1)
+})
+
+test_that("a failed cookie request is tried again on the next fetch", {
+  local_table_server()
+  asked <- 0
+  local_mocked_bindings(.nso_perform = function(...) {
+    asked <<- asked + 1
+    cli::cli_abort("unavailable", class = "mongolstats_http_error")
+  })
+  expect_null(.px_session_cookie("A", "T1.px", "en"))
+  expect_null(.px_session_cookie("A", "T1.px", "en"))
+  expect_equal(asked, 2)
+})
+
+test_that("a rejected query reports the server's reason and drops the cookie", {
+  sent <- local_table_server()
+  answer <- .nso_perform
+  local_mocked_bindings(.nso_perform = function(req, path = NULL) {
+    if (is.null(req$body)) {
+      return(answer(req))
+    }
+    sent$log <- c(sent$log, "rejected")
+    cli::cli_abort(
+      "mongolstats HTTP error.",
+      class = "mongolstats_http_error", status = 400L,
+      parent = structure(
+        class = c("httr2_http", "error", "condition"),
+        list(
+          message = "HTTP 400", call = NULL,
+          resp = httr2::response(400, body = charToRaw("Too many {values}"))
+        )
+      )
+    )
+  })
+  err <- expect_error(
+    nso_data("T1", list(Year = "2024")), "Too many {values}",
+    fixed = TRUE, class = "mongolstats_http_error"
+  )
+  expect_equal(err$status, 400L)
+  # Both forms of the address are tried
+  expect_equal(sent$log, c("GET en", "rejected", "rejected"))
+  expect_null(.mongolstats_px_env$cookies[[.px_cookie_key("en")]])
+})
