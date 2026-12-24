@@ -6,11 +6,12 @@
   value[!observed] <- NA_real_
   tibble::tibble(
     value_raw = raw,
-    value_status = ifelse(
+    # as.character() keeps the type when there are no values
+    value_status = as.character(ifelse(
       missing,
       "missing",
       ifelse(observed, "observed", "symbol")
-    ),
+    )),
     value = value
   )
 }

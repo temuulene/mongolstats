@@ -306,3 +306,17 @@ test_that("original date fields remain available beside parsed dates without raw
   expect_identical(x$dates$updated_date, as.Date(NA_character_))
   expect_contains(x$quality_flags$field, "updated_date")
 })
+
+test_that("relations given as plain text do not stop a record or a search", {
+  local_mocked_bindings(.nso_metadata_request = function(...) {
+    list(id = 5L, name = "x", unit = "MNT", indicators_classifications = list("a"))
+  })
+  x <- nso_metadata("indicator", 5)
+  expect_identical(x$context$unit$name_mn, "MNT")
+
+  local_mocked_bindings(.nso_metadata_request = function(...) {
+    list(data = list(list(id = 1L, name = "a", organization = "NSO", sectors = "Health")))
+  })
+  out <- nso_metadata_search(organization = 1)
+  expect_identical(out$id, "1")
+})

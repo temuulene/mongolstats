@@ -64,6 +64,9 @@ nso_search <- function(
   if (!is.logical(live) || length(live) != 1L || is.na(live)) {
     cli_abort("{.arg live} must be {.code TRUE} or {.code FALSE}.")
   }
+  if (!is.null(sector)) {
+    .check_sector(sector)
+  }
   if (live) {
     out <- .nso_live_search(query)
     if (!is.null(sector)) out <- .in_sector(out, sector)

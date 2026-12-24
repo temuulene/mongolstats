@@ -152,7 +152,8 @@ test_that("a table that moved folder is found and the index updated", {
 
   expect_message(dims <- nso_dims("DT_NSO_0300_001V2"), class = "mongolstats_table_moved")
   expect_true("Year" %in% dims$dim)
-  expect_equal(.px_resolve_table("DT_NSO_0300_001V2")$row$px_path, idx$px_path[hit][1])
+  # NSO lists this table in several folders; any of them is a valid location
+  expect_true(.px_resolve_table("DT_NSO_0300_001V2")$row$px_path %in% idx$px_path[hit])
 })
 
 test_that("nso_package works with multiple tables", {

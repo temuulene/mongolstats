@@ -176,7 +176,8 @@
         call = call
       )
     }
-    out[[j]] <- as.character(mapped)
+    # A code and its label can name the same value; ask for it only once
+    out[[j]] <- unique(as.character(mapped))
   }
   out
 }

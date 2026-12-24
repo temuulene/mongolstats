@@ -104,3 +104,79 @@ test_that("nso_itms_detail() joins Mongolian labels on the dimension code", {
   expect_equal(d$field, c("Sex", "Sex", "Year", "Year"))
   expect_equal(d$scr_mn, unlist(c(mn[[1]]$valueTexts, mn[[2]]$valueTexts)))
 })
+
+# Two dimensions share a display name, and the Mongolian metadata repeats a
+# code in one dimension and misses a label in another.
+with_awkward_meta <- function(env = parent.frame()) {
+  dimension <- function(code, text, values, labels) {
+    list(code = code, text = text, values = as.list(values), valueTexts = as.list(labels))
+  }
+  en <- list(title = "T", variables = list(
+    dimension("A", "Indicator", c("0", "1"), c("Births", "Deaths")),
+    dimension("B", "Indicator", c("0", "1"), c("Urban", "Rural")),
+    dimension("Y", "Year", c("0", "1"), c("2024", "2023"))
+  ))
+  mn <- en
+  mn$variables[[2]] <- dimension("B", "Indicator", c("0", "0", "1"), c("u", "u2", "r"))
+  mn$variables[[3]]$valueTexts <- list("2024")
+  testthat::local_mocked_bindings(
+    .px_table_meta = function(tbl_id, lang = "en", ...) {
+      list(
+        meta = if (lang == "en") en else mn, px_file = "T.px", paths = "x",
+        row = tibble::tibble(px_path = "x", px_file = "T.px")
+      )
+    },
+    .px_session_cookie = function(...) NULL,
+    .px_post = function(tbl_id, paths, px_file, body, ...) {
+      keys <- expand.grid(
+        lapply(body$query, function(q) unclass(q$selection$values)),
+        stringsAsFactors = FALSE
+      )
+      list(
+        columns = c(
+          lapply(en$variables, function(v) list(code = v$code, text = v$text, type = "d")),
+          list(list(code = "v", text = "v", type = "c"))
+        ),
+        data = lapply(seq_len(nrow(keys)), function(i) {
+          list(key = unname(as.list(keys[i, ])), values = list(as.character(i)))
+        })
+      )
+    },
+    .package = "mongolstats",
+    .env = env
+  )
+}
+
+test_that("dimensions that share a display name get their own labels", {
+  with_awkward_meta()
+  out <- nso_data("T", list(Year = "2024"), labels = "en")
+  expect_equal(out$Indicator_en, unname(c("0" = "Births", "1" = "Deaths")[out$Indicator]))
+  expect_equal(out$Indicator.1_en, unname(c("0" = "Urban", "1" = "Rural")[out$Indicator.1]))
+})
+
+test_that("nso_variables() keeps one row per value when metadata is irregular", {
+  with_awkward_meta()
+  out <- nso_variables("T")
+  expect_named(out, c("field", "itm_id", "scr_eng", "scr_mn", "px_path", "px_file"))
+  expect_equal(out$scr_eng, c("Births", "Deaths", "Urban", "Rural", "2024", "2023"))
+  expect_equal(out$scr_mn, c("Births", "Deaths", "u", "r", NA, NA))
+
+  # A repeated code keeps its own English label
+  withr::local_options(mongolstats.lang = "en")
+  local_mocked_bindings(.px_table_meta = function(...) {
+    list(
+      meta = list(variables = list(list(
+        code = "B", text = "B", values = list("0", "0", "1"), valueTexts = list("u", "u2", "r")
+      ))),
+      row = tibble::tibble(px_path = "x", px_file = "T.px")
+    )
+  })
+  expect_equal(nso_variables("T")$scr_eng, c("u", "u2", "r"))
+})
+
+test_that("a value selected by code and by label is requested once", {
+  with_awkward_meta()
+  withr::local_options(mongolstats.max_cells = 1)
+  out <- nso_data("T", list(A = c("0", "Births"), B = "0", Year = "2024"))
+  expect_equal(nrow(out), 1)
+})

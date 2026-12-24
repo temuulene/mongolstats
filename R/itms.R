@@ -66,20 +66,33 @@ nso_variables <- function(tbl_id) {
 #' nso_itms_by_sector("Population, household")
 #' @export
 nso_itms_by_sector <- function(list_id) {
-  if (!is.character(list_id) || length(list_id) != 1L || is.na(list_id)) {
-    cli_abort(
-      "{.arg list_id} must be a single character string, not {.obj_type_friendly {list_id}}."
-    )
-  }
+  .check_sector(list_id)
   .in_sector(nso_tables(), list_id)
 }
 
-# Tables in folder `path` or any folder below it
+.check_sector <- function(
+  x,
+  arg = rlang::caller_arg(x),
+  call = rlang::caller_env()
+) {
+  force(arg)
+  if (!is.character(x) || length(x) != 1L || is.na(x)) {
+    cli_abort(
+      "{.arg {arg}} must be a single character string, not {.obj_type_friendly {x}}.",
+      call = call
+    )
+  }
+}
+
+# Tables in folder `path` or any folder below it; "" is the catalogue root
 .in_sector <- function(tables, path) {
   if (!nrow(tables)) {
     return(tables)
   }
   path <- sub("/+$", "", path)
+  if (!nzchar(path)) {
+    return(tables)
+  }
   keep <- tables$px_path == path | startsWith(tables$px_path, paste0(path, "/"))
   tables[keep, , drop = FALSE]
 }

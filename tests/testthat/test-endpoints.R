@@ -120,3 +120,10 @@ test_that("nso_search(fixed = TRUE) matches literally, like nso_itms_search()", 
   expect_equal(nso_itms(), nso_tables())
   expect_snapshot(nso_search("x", fixed = NA), error = TRUE)
 })
+
+test_that("nso_search() validates `sector` and reads \"\" as the catalogue root", {
+  expect_error(nso_search("population", sector = NA_character_), "single character string")
+  expect_error(nso_search("population", sector = c("a", "b")), "single character string")
+  expect_equal(nso_search("population", sector = ""), nso_search("population"))
+  expect_equal(nso_itms_by_sector(""), nso_tables())
+})
