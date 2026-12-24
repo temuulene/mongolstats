@@ -110,6 +110,10 @@
 <li>Strengthened all analytical tutorials with checked observation keys, common calendar periods, strict missing-count aggregation and denominator validation.</li>
 <li>Qualified cancer, mortality, geographic and pollution interpretations; added explicit source/fallback coverage and conservative discrete funnel screening.</li>
 <li>Added reusable teaching helpers, offline analytical regression checks and a maintainer warning log for website builds.</li>
+<li>
+<code><a href="../reference/nso_data.html">nso_data()</a></code>, <code><a href="../reference/nso_fetch.html">nso_fetch()</a></code> and <code><a href="../reference/nso_package.html">nso_package()</a></code> no longer ask the server for the same table description twice in one fetch, and take the session cookie from that response. The first fetch with English labels in a session needs two requests instead of four, so it waits less for request slots. The spacing between requests is unchanged.</li>
+<li>
+<code><a href="../reference/nso_period_date.html">nso_period_date()</a></code> is faster on long columns with repeated periods.</li>
 </ul>
 </div>
     <div class="section level2">

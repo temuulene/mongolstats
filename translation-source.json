@@ -5646,6 +5646,12 @@
     "kind": "html"
   },
   {
+    "id": "a696f77fb73d8982ecb9",
+    "source": "{1}, {2} and {3} no longer ask the server for the same table description twice in one fetch, and take the session cookie from that response. The first fetch with English labels in a session needs two requests instead of four, so it waits less for request slots. The spacing between requests is unchanged.",
+    "page": "news/index.html",
+    "kind": "html"
+  },
+  {
     "id": "a696ff0765fa8d645801",
     "source": "Curated concept, alias, or qualified identifier such as {1}. Portal lookups require the explicit {2} prefix and access the live or session-cached catalog.",
     "page": "reference/nso_indicator.html",
@@ -6687,6 +6693,12 @@
     "id": "c36d819e7bc6d2b7da51",
     "source": "Use",
     "page": "articles/data-provenance.html",
+    "kind": "html"
+  },
+  {
+    "id": "c3c8d5d807cdee7b6976",
+    "source": "{1} is faster on long columns with repeated periods.",
+    "page": "news/index.html",
     "kind": "html"
   },
   {
