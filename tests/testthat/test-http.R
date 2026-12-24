@@ -350,7 +350,7 @@ local_table_server <- function(env = parent.frame()) {
   dimension <- function(code, values, labels) {
     list(code = code, text = code, values = values, valueTexts = labels)
   }
-  local_mocked_bindings(
+  testthat::local_mocked_bindings(
     .nso_perform = function(req, path = NULL) {
       post <- !is.null(req$body)
       lang <- if (grepl("/mn/", req$url, fixed = TRUE)) "mn" else "en"
