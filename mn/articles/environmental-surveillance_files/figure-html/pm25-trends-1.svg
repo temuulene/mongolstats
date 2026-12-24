@@ -936,7 +936,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <text x="47.36" y="495.67" text-anchor="end" style="font-size: 9.90px;fill: #536873; font-family: &quot;Source Sans 3&quot;;" textLength="14.77px" lengthAdjust="spacingAndGlyphs">100</text>
 <text x="47.36" y="479.58" text-anchor="end" style="font-size: 9.90px;fill: #536873; font-family: &quot;Source Sans 3&quot;;" textLength="14.77px" lengthAdjust="spacingAndGlyphs">150</text>
 <text x="47.36" y="463.49" text-anchor="end" style="font-size: 9.90px;fill: #536873; font-family: &quot;Source Sans 3&quot;;" textLength="14.77px" lengthAdjust="spacingAndGlyphs">200</text>
-<text transform="translate(21.16,303.96) rotate(-90)" text-anchor="middle" style="font-size: 11.00px;fill: #183442; font-family: &quot;Source Sans 3&quot;;" textLength="66.02px" lengthAdjust="spacingAndGlyphs">PM2.5 (µg/m³)</text>
+<text transform="translate(21.16,303.96) rotate(-90.00)" text-anchor="middle" style="font-size: 11.00px;fill: #183442; font-family: &quot;Source Sans 3&quot;;" textLength="66.02px" lengthAdjust="spacingAndGlyphs">PM2.5 (µg/m³)</text>
 <text x="13.95" y="39.69" style="font-size: 11.00px;fill: #536873; font-family: &quot;Source Sans 3&quot;;">Тасархай = 2016 оны жилийн лавлах (25 µg/m³); цэгэн = ДЭМБ-ын жилийн зөвлөмж (5 µg/m³)</text>
 <text x="13.95" y="22.54" style="font-size: 13.20px; font-weight: bold;fill: #183442; font-family: &quot;Source Sans 3&quot;;">Улаанбаатарын сонгосон станцын сарын дундаж PM2.5</text>
 <text x="13.95" y="559.96" style="font-size: 9.35px;fill: #536873; font-family: &quot;Source Sans 3&quot;;">ҮСХ-ны шууд хариу | Жишээний 75% бүрэн байдлын дүрэм | ҮСХ DT_NSO_2400_015V5</text>

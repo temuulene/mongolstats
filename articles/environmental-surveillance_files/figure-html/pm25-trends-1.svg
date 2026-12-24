@@ -936,7 +936,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <text x='47.36' y='495.67' text-anchor='end' style='font-size: 9.90px;fill: #536873; font-family: "Source Sans 3";' textLength='14.77px' lengthAdjust='spacingAndGlyphs'>100</text>
 <text x='47.36' y='479.58' text-anchor='end' style='font-size: 9.90px;fill: #536873; font-family: "Source Sans 3";' textLength='14.77px' lengthAdjust='spacingAndGlyphs'>150</text>
 <text x='47.36' y='463.49' text-anchor='end' style='font-size: 9.90px;fill: #536873; font-family: "Source Sans 3";' textLength='14.77px' lengthAdjust='spacingAndGlyphs'>200</text>
-<text transform='translate(21.16,303.96) rotate(-90)' text-anchor='middle' style='font-size: 11.00px;fill: #183442; font-family: "Source Sans 3";' textLength='66.02px' lengthAdjust='spacingAndGlyphs'>PM2.5 (µg/m³)</text>
+<text transform='translate(21.16,303.96) rotate(-90.00)' text-anchor='middle' style='font-size: 11.00px;fill: #183442; font-family: "Source Sans 3";' textLength='66.02px' lengthAdjust='spacingAndGlyphs'>PM2.5 (µg/m³)</text>
 <text x='13.95' y='39.69' style='font-size: 11.00px;fill: #536873; font-family: "Source Sans 3";' textLength='390.28px' lengthAdjust='spacingAndGlyphs'>Dashed = 2016 annual reference (25 µg/m³); dotted = WHO annual guideline (5 µg/m³)</text>
 <text x='13.95' y='22.54' style='font-size: 13.20px; font-weight: bold;fill: #183442; font-family: "Source Sans 3";' textLength='312.66px' lengthAdjust='spacingAndGlyphs'>Monthly Mean PM2.5 at Selected Ulaanbaatar Stations</text>
 <text x='13.95' y='559.96' style='font-size: 9.35px;fill: #536873; font-family: "Source Sans 3";' textLength='320.69px' lengthAdjust='spacingAndGlyphs'>Live NSO response | Illustrative 75% completeness rule | NSO DT_NSO_2400_015V5</text>

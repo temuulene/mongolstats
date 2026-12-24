@@ -151,20 +151,20 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <polyline points='430.26,273.73 430.26,113.90 ' style='stroke-width: 0.64; stroke: #E5ECEF; stroke-linecap: butt;' />
 <polyline points='466.39,273.73 466.39,113.90 ' style='stroke-width: 0.64; stroke: #E5ECEF; stroke-linecap: butt;' />
 <line x1='47.37' y1='216.91' x2='488.06' y2='216.91' style='stroke-width: 1.07; stroke: #7F7F7F; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
-<polyline points='69.04,260.33 105.16,236.91 141.28,233.70 177.41,232.21 213.53,243.37 249.65,222.27 285.77,214.52 321.90,232.40 358.02,186.10 394.14,183.82 430.26,192.18 466.39,165.10 ' style='stroke-width: 2.56; stroke: #183442; stroke-linecap: butt;' />
+<polyline points='69.04,260.45 105.16,237.06 141.28,232.96 177.41,231.63 213.53,243.40 249.65,222.13 285.77,213.88 321.90,232.39 358.02,186.48 394.14,184.18 430.26,192.32 466.39,166.00 ' style='stroke-width: 2.56; stroke: #183442; stroke-linecap: butt;' />
 <polyline points='69.04,251.94 105.16,234.89 141.28,245.00 177.41,228.59 213.53,233.56 249.65,223.16 285.77,218.17 321.90,252.88 358.02,142.89 394.14,160.94 430.26,221.61 466.39,189.27 ' style='stroke-width: 2.56; stroke: #C2623D; stroke-linecap: butt;' />
-<circle cx='69.04' cy='260.33' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='105.16' cy='236.91' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='141.28' cy='233.70' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='177.41' cy='232.21' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='213.53' cy='243.37' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='249.65' cy='222.27' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='285.77' cy='214.52' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='321.90' cy='232.40' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='358.02' cy='186.10' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='394.14' cy='183.82' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='430.26' cy='192.18' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='466.39' cy='165.10' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='69.04' cy='260.45' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='105.16' cy='237.06' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='141.28' cy='232.96' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='177.41' cy='231.63' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='213.53' cy='243.40' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='249.65' cy='222.13' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='285.77' cy='213.88' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='321.90' cy='232.39' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='358.02' cy='186.48' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='394.14' cy='184.18' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='430.26' cy='192.32' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='466.39' cy='166.00' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
 <circle cx='466.39' cy='189.27' r='3.56' style='stroke-width: 0.71; stroke: #C2623D; fill: #C2623D;' />
 <circle cx='430.26' cy='221.61' r='3.56' style='stroke-width: 0.71; stroke: #C2623D; fill: #C2623D;' />
 <circle cx='394.14' cy='160.94' r='3.56' style='stroke-width: 0.71; stroke: #C2623D; fill: #C2623D;' />
@@ -203,20 +203,20 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <polyline points='430.26,476.42 430.26,316.58 ' style='stroke-width: 0.64; stroke: #E5ECEF; stroke-linecap: butt;' />
 <polyline points='466.39,476.42 466.39,316.58 ' style='stroke-width: 0.64; stroke: #E5ECEF; stroke-linecap: butt;' />
 <line x1='47.37' y1='419.59' x2='488.06' y2='419.59' style='stroke-width: 1.07; stroke: #7F7F7F; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
-<polyline points='69.04,424.57 105.16,434.99 141.28,411.14 177.41,435.85 213.53,427.44 249.65,429.33 285.77,423.50 321.90,446.03 358.02,417.23 394.14,424.49 430.26,407.33 466.39,353.22 ' style='stroke-width: 2.56; stroke: #183442; stroke-linecap: butt;' />
+<polyline points='69.04,424.84 105.16,435.22 141.28,410.13 177.41,435.02 213.53,427.54 249.65,429.11 285.77,422.55 321.90,446.00 358.02,417.71 394.14,424.92 430.26,407.50 466.39,354.57 ' style='stroke-width: 2.56; stroke: #183442; stroke-linecap: butt;' />
 <polyline points='69.04,395.48 105.16,413.76 141.28,387.49 177.41,409.59 213.53,421.94 249.65,451.17 285.77,438.76 321.90,464.12 358.02,397.05 394.14,451.44 430.26,463.14 466.39,341.17 ' style='stroke-width: 2.56; stroke: #C2623D; stroke-linecap: butt;' />
-<circle cx='69.04' cy='424.57' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='105.16' cy='434.99' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='141.28' cy='411.14' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='177.41' cy='435.85' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='213.53' cy='427.44' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='249.65' cy='429.33' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='285.77' cy='423.50' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='321.90' cy='446.03' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='358.02' cy='417.23' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='394.14' cy='424.49' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='430.26' cy='407.33' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
-<circle cx='466.39' cy='353.22' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='69.04' cy='424.84' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='105.16' cy='435.22' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='141.28' cy='410.13' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='177.41' cy='435.02' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='213.53' cy='427.54' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='249.65' cy='429.11' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='285.77' cy='422.55' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='321.90' cy='446.00' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='358.02' cy='417.71' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='394.14' cy='424.92' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='430.26' cy='407.50' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
+<circle cx='466.39' cy='354.57' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
 <circle cx='466.39' cy='341.17' r='3.56' style='stroke-width: 0.71; stroke: #C2623D; fill: #C2623D;' />
 <circle cx='430.26' cy='463.14' r='3.56' style='stroke-width: 0.71; stroke: #C2623D; fill: #C2623D;' />
 <circle cx='394.14' cy='451.44' r='3.56' style='stroke-width: 0.71; stroke: #C2623D; fill: #C2623D;' />
@@ -273,7 +273,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <text x='42.43' y='422.84' text-anchor='end' style='font-size: 9.90px;fill: #536873; font-family: "Source Sans 3";' textLength='4.92px' lengthAdjust='spacingAndGlyphs'>0</text>
 <text x='42.43' y='381.11' text-anchor='end' style='font-size: 9.90px;fill: #536873; font-family: "Source Sans 3";' textLength='4.92px' lengthAdjust='spacingAndGlyphs'>5</text>
 <text x='42.43' y='339.38' text-anchor='end' style='font-size: 9.90px;fill: #536873; font-family: "Source Sans 3";' textLength='9.84px' lengthAdjust='spacingAndGlyphs'>10</text>
-<text transform='translate(21.16,295.16) rotate(-90)' text-anchor='middle' style='font-size: 11.00px;fill: #183442; font-family: "Source Sans 3";' textLength='100.36px' lengthAdjust='spacingAndGlyphs'>% from series average</text>
+<text transform='translate(21.16,295.16) rotate(-90.00)' text-anchor='middle' style='font-size: 11.00px;fill: #183442; font-family: "Source Sans 3";' textLength='100.36px' lengthAdjust='spacingAndGlyphs'>% from series average</text>
 <line x1='191.54' y1='68.73' x2='205.37' y2='68.73' style='stroke-width: 2.56; stroke: #183442; stroke-linecap: butt;' />
 <circle cx='198.46' cy='68.73' r='3.56' style='stroke-width: 0.71; stroke: #183442; fill: #183442;' />
 <line x1='260.13' y1='68.73' x2='273.95' y2='68.73' style='stroke-width: 2.56; stroke: #C2623D; stroke-linecap: butt;' />

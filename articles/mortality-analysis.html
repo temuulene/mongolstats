@@ -399,10 +399,10 @@ only.</p>
 <span>    caption <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/paste.html" class="external-link">paste0</a></span><span class="op">(</span><span class="st">"Dashed line = average of all months, "</span>, <span class="va">period</span><span class="op">)</span></span>
 <span>  <span class="op">)</span></span></code></pre></div>
 <p><img src="mortality-analysis_files/figure-html/monthly-means-plot-1.svg" alt="Equal-year monthly means of recorded deaths per day with approximate independent-year confidence intervals." width="100%"></p>
-<p>December averages 50.6 recorded deaths per day, +6.8% relative to
+<p>December averages 50.6 recorded deaths per day, +6.7% relative to
 total deaths divided by total days in the other eleven months. Excluding
 2020-2022, the highest equal-year monthly mean is in December and
-December’s contrast is +8.7%. These are descriptive contrasts; they do
+December’s contrast is +8.6%. These are descriptive contrasts; they do
 not establish their cause.</p>
 <hr>
 </div>
@@ -533,7 +533,7 @@ into a smooth <strong>trend</strong>, a repeating
 <p><img src="mortality-analysis_files/figure-html/seasonal-pattern-1.svg" alt="Estimated periodic monthly component of recorded deaths per day from the descriptive STL model." width="100%"></p>
 <blockquote>
 <p><strong>STL description:</strong> The largest fitted periodic
-component is in December, about 4.7 recorded deaths per day above the
+component is in December, about 4.5 recorded deaths per day above the
 smooth trend. STL imposes one repeating seasonal pattern here. It does
 not identify a temperature effect or establish the absence of one.</p>
 </blockquote>
@@ -640,11 +640,11 @@ age composition.</p>
 <tbody>
 <tr class="odd">
 <td align="left">Pearson dispersion</td>
-<td align="right">4.91</td>
+<td align="right">4.93</td>
 </tr>
 <tr class="even">
 <td align="left">Adjacent-month residual correlation</td>
-<td align="right">-0.06</td>
+<td align="right">-0.07</td>
 </tr>
 </tbody>
 </table>
@@ -696,11 +696,11 @@ cycle.</p>
 </tr>
 <tr class="even">
 <td align="left"><strong>Seasonal amplitude</strong></td>
-<td align="left">±0.9 deaths/day (2.0% of the mean)</td>
+<td align="left">±0.9 deaths/day (1.9% of the mean)</td>
 </tr>
 <tr class="odd">
 <td align="left"><strong>Model fit (R², including trend)</strong></td>
-<td align="left">33.7%</td>
+<td align="left">37.1%</td>
 </tr>
 </tbody>
 </table>
@@ -794,18 +794,18 @@ mortality displacement.</p>
 <tr class="odd">
 <td align="right">2024</td>
 <td align="left">55.0</td>
-<td align="left">50.4</td>
-<td align="left">+9.1%</td>
+<td align="left">50.8</td>
+<td align="left">+8.3%</td>
 </tr>
 <tr class="even">
 <td align="right">2025</td>
-<td align="left">52.3</td>
-<td align="left">49.6</td>
-<td align="left">+5.5%</td>
+<td align="left">52.7</td>
+<td align="left">50.2</td>
+<td align="left">+5.0%</td>
 </tr>
 </tbody>
 </table>
-<p>December is at least 5% above its neighbours in 7 of 10 years.
+<p>December is at least 5% above its neighbours in 6 of 10 years.
 Possible explanations remain hypotheses:</p>
 <ul>
 <li>
@@ -1028,7 +1028,7 @@ location-of-death effect or a cause of the December pattern.</p>
 </tr>
 <tr class="even">
 <td align="left"><strong>Average deaths per day</strong></td>
-<td align="left">47.6</td>
+<td align="left">47.7</td>
 </tr>
 <tr class="odd">
 <td align="left"><strong>Highest month</strong></td>
@@ -1036,7 +1036,7 @@ location-of-death effect or a cause of the December pattern.</p>
 </tr>
 <tr class="even">
 <td align="left"><strong>Lowest month</strong></td>
-<td align="left">January (45.1 deaths/day)</td>
+<td align="left">January (45.2 deaths/day)</td>
 </tr>
 <tr class="odd">
 <td align="left"><strong>Winter (Nov–Mar) vs other months</strong></td>
@@ -1050,7 +1050,7 @@ months</strong></td>
 <tr class="odd">
 <td align="left"><strong>December vs its neighbours, ≥5%
 higher</strong></td>
-<td align="left">7 of 10 years</td>
+<td align="left">6 of 10 years</td>
 </tr>
 </tbody>
 </table>
@@ -1137,18 +1137,18 @@ R session details
 <span><span class="co">#&gt; [4] tidyr_1.3.2            dplyr_1.2.1            mongolstats_0.4.0.9000</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; loaded via a namespace (and not attached):</span></span>
-<span><span class="co">#&gt;  [1] gtable_0.3.6       jsonlite_2.0.0     compiler_4.6.2     filelock_1.0.3    </span></span>
-<span><span class="co">#&gt;  [5] tidyselect_1.2.1   stringr_1.6.0      jquerylib_0.1.4    systemfonts_1.3.5 </span></span>
+<span><span class="co">#&gt;  [1] gtable_0.3.6       jsonlite_2.1.0     compiler_4.6.2     filelock_1.0.3    </span></span>
+<span><span class="co">#&gt;  [5] tidyselect_1.2.1   stringr_1.6.0      jquerylib_0.1.4    systemfonts_1.3.6 </span></span>
 <span><span class="co">#&gt;  [9] textshaping_1.1.0  yaml_2.3.12        fastmap_1.2.0      R6_2.6.1          </span></span>
-<span><span class="co">#&gt; [13] labeling_0.4.3     generics_0.1.4     curl_8.2.0         httr2_1.3.0       </span></span>
-<span><span class="co">#&gt; [17] knitr_1.52         htmlwidgets_1.6.4  tibble_3.3.1       desc_1.4.3        </span></span>
-<span><span class="co">#&gt; [21] svglite_2.2.2      RColorBrewer_1.1-3 bslib_0.12.0       pillar_1.11.1     </span></span>
-<span><span class="co">#&gt; [25] rlang_1.3.0        stringi_1.8.9      cachem_1.1.0       xfun_0.63         </span></span>
-<span><span class="co">#&gt; [29] S7_1.0.0           fs_2.1.0           sass_0.5.0         otel_0.3.0        </span></span>
+<span><span class="co">#&gt; [13] labeling_0.4.3     generics_0.1.4     curl_8.3.0         httr2_1.3.0       </span></span>
+<span><span class="co">#&gt; [17] knitr_1.53         htmlwidgets_1.6.4  tibble_3.3.1       desc_1.4.3        </span></span>
+<span><span class="co">#&gt; [21] svglite_2.3.0      RColorBrewer_1.1-3 bslib_0.12.0       pillar_1.11.1     </span></span>
+<span><span class="co">#&gt; [25] rlang_1.3.0        stringi_1.8.9      cachem_1.1.0       xfun_0.64         </span></span>
+<span><span class="co">#&gt; [29] S7_1.0.1           fs_2.1.0           sass_0.5.0         otel_0.3.0        </span></span>
 <span><span class="co">#&gt; [33] timechange_0.4.0   cli_3.6.6          withr_3.0.3        pkgdown_2.1.3     </span></span>
 <span><span class="co">#&gt; [37] magrittr_2.0.5     digest_0.6.39      grid_4.6.2         lifecycle_1.0.5   </span></span>
-<span><span class="co">#&gt; [41] vctrs_0.7.3        evaluate_1.0.5     glue_1.8.1         farver_2.1.2      </span></span>
-<span><span class="co">#&gt; [45] rmarkdown_2.32     purrr_1.2.2        tools_4.6.2        pkgconfig_2.0.3   </span></span>
+<span><span class="co">#&gt; [41] vctrs_0.7.4        evaluate_1.0.5     glue_1.8.1         farver_2.1.2      </span></span>
+<span><span class="co">#&gt; [45] rmarkdown_2.33     purrr_1.3.0        tools_4.6.2        pkgconfig_2.0.3   </span></span>
 <span><span class="co">#&gt; [49] htmltools_0.5.9</span></span></code></pre></div>
 </details>
 </div>

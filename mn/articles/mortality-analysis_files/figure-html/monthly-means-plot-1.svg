@@ -135,9 +135,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </defs>
 <g clip-path="url(#cpNDcuMzd8NDg4LjA2fDU0LjExfDI0MC4yNQ==)">
 <polyline points="47.37,240.25 488.06,240.25 " style="stroke-width: 0.64; stroke: #E5ECEF; stroke-linecap: butt;"/>
-<polyline points="47.37,180.03 488.06,180.03 " style="stroke-width: 0.64; stroke: #E5ECEF; stroke-linecap: butt;"/>
-<polyline points="47.37,119.81 488.06,119.81 " style="stroke-width: 0.64; stroke: #E5ECEF; stroke-linecap: butt;"/>
-<polyline points="47.37,59.59 488.06,59.59 " style="stroke-width: 0.64; stroke: #E5ECEF; stroke-linecap: butt;"/>
+<polyline points="47.37,180.10 488.06,180.10 " style="stroke-width: 0.64; stroke: #E5ECEF; stroke-linecap: butt;"/>
+<polyline points="47.37,119.96 488.06,119.96 " style="stroke-width: 0.64; stroke: #E5ECEF; stroke-linecap: butt;"/>
+<polyline points="47.37,59.82 488.06,59.82 " style="stroke-width: 0.64; stroke: #E5ECEF; stroke-linecap: butt;"/>
 <polyline points="69.04,240.25 69.04,54.11 " style="stroke-width: 0.64; stroke: #E5ECEF; stroke-linecap: butt;"/>
 <polyline points="105.16,240.25 105.16,54.11 " style="stroke-width: 0.64; stroke: #E5ECEF; stroke-linecap: butt;"/>
 <polyline points="141.28,240.25 141.28,54.11 " style="stroke-width: 0.64; stroke: #E5ECEF; stroke-linecap: butt;"/>
@@ -150,61 +150,61 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <polyline points="394.14,240.25 394.14,54.11 " style="stroke-width: 0.64; stroke: #E5ECEF; stroke-linecap: butt;"/>
 <polyline points="430.26,240.25 430.26,54.11 " style="stroke-width: 0.64; stroke: #E5ECEF; stroke-linecap: butt;"/>
 <polyline points="466.39,240.25 466.39,54.11 " style="stroke-width: 0.64; stroke: #E5ECEF; stroke-linecap: butt;"/>
-<rect x="52.78" y="104.37" width="32.51" height="135.88" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
-<rect x="88.91" y="100.34" width="32.51" height="139.90" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
-<rect x="125.03" y="99.79" width="32.51" height="140.45" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
-<rect x="161.15" y="99.54" width="32.51" height="140.71" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
-<rect x="197.27" y="101.45" width="32.51" height="138.79" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
-<rect x="233.40" y="97.83" width="32.51" height="142.42" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
-<rect x="269.52" y="96.50" width="32.51" height="143.75" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
-<rect x="305.64" y="99.57" width="32.51" height="140.68" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
+<rect x="52.78" y="104.33" width="32.51" height="135.92" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
+<rect x="88.91" y="100.31" width="32.51" height="139.94" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
+<rect x="125.03" y="99.60" width="32.51" height="140.64" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
+<rect x="161.15" y="99.38" width="32.51" height="140.87" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
+<rect x="197.27" y="101.40" width="32.51" height="138.85" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
+<rect x="233.40" y="97.74" width="32.51" height="142.50" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
+<rect x="269.52" y="96.33" width="32.51" height="143.92" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
+<rect x="305.64" y="99.51" width="32.51" height="140.74" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
 <rect x="341.76" y="91.62" width="32.51" height="148.63" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
 <rect x="377.89" y="91.22" width="32.51" height="149.02" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
-<rect x="414.01" y="92.66" width="32.51" height="147.59" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
-<rect x="450.13" y="88.01" width="32.51" height="152.24" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C2623D; fill-opacity: 0.80;"/>
-<polyline points="63.62,96.12 74.46,96.12 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="69.04,96.12 69.04,112.61 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="63.62,112.61 74.46,112.61 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="99.74,92.28 110.58,92.28 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="105.16,92.28 105.16,108.40 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="99.74,108.40 110.58,108.40 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="135.87,93.50 146.70,93.50 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="141.28,93.50 141.28,106.08 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="135.87,106.08 146.70,106.08 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="171.99,92.28 182.83,92.28 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="177.41,92.28 177.41,106.79 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="171.99,106.79 182.83,106.79 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="208.11,95.55 218.95,95.55 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="213.53,95.55 213.53,107.35 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="208.11,107.35 218.95,107.35 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="244.23,87.30 255.07,87.30 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="249.65,87.30 249.65,108.36 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="244.23,108.36 255.07,108.36 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="280.36,86.16 291.19,86.16 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="285.77,86.16 285.77,106.84 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="280.36,106.84 291.19,106.84 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="316.48,91.52 327.31,91.52 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="321.90,91.52 321.90,107.62 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="316.48,107.62 327.31,107.62 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="352.60,76.72 363.44,76.72 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="358.02,76.72 358.02,106.51 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="352.60,106.51 363.44,106.51 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<rect x="414.01" y="92.62" width="32.51" height="147.63" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #167D8D; fill-opacity: 0.80;"/>
+<rect x="450.13" y="88.10" width="32.51" height="152.15" style="stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C2623D; fill-opacity: 0.80;"/>
+<polyline points="63.62,95.96 74.46,95.96 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="69.04,95.96 69.04,112.69 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="63.62,112.69 74.46,112.69 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="99.74,92.42 110.58,92.42 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="105.16,92.42 105.16,108.20 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="99.74,108.20 110.58,108.20 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="135.87,92.91 146.70,92.91 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="141.28,92.91 141.28,106.30 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="135.87,106.30 146.70,106.30 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="171.99,91.85 182.83,91.85 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="177.41,91.85 177.41,106.91 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="171.99,106.91 182.83,106.91 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="208.11,95.37 218.95,95.37 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="213.53,95.37 213.53,107.43 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="208.11,107.43 218.95,107.43 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="244.23,87.09 255.07,87.09 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="249.65,87.09 249.65,108.39 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="244.23,108.39 255.07,108.39 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="280.36,85.94 291.19,85.94 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="285.77,85.94 285.77,106.71 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="280.36,106.71 291.19,106.71 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="316.48,91.53 327.31,91.53 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="321.90,91.53 321.90,107.49 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="316.48,107.49 327.31,107.49 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="352.60,76.69 363.44,76.69 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="358.02,76.69 358.02,106.55 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="352.60,106.55 363.44,106.55 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
 <polyline points="388.72,71.03 399.56,71.03 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="394.14,71.03 394.14,111.42 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="388.72,111.42 399.56,111.42 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="424.85,77.44 435.68,77.44 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="430.26,77.44 430.26,107.88 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="424.85,107.88 435.68,107.88 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="460.97,74.63 471.80,74.63 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="466.39,74.63 466.39,101.39 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<polyline points="460.97,101.39 471.80,101.39 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
-<line x1="47.37" y1="96.91" x2="488.06" y2="96.91" style="stroke-width: 1.07; stroke: #7F7F7F; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;"/>
+<polyline points="394.14,71.03 394.14,111.41 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="388.72,111.41 399.56,111.41 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="424.85,77.34 435.68,77.34 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="430.26,77.34 430.26,107.90 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="424.85,107.90 435.68,107.90 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="460.97,74.71 471.80,74.71 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="466.39,74.71 466.39,101.49 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<polyline points="460.97,101.49 471.80,101.49 " style="stroke-width: 1.07; stroke: #183442; stroke-linecap: butt;"/>
+<line x1="47.37" y1="96.85" x2="488.06" y2="96.85" style="stroke-width: 1.07; stroke: #7F7F7F; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;"/>
 </g>
 <g clip-path="url(#cpMC4wMHw1MDQuMDB8MC4wMHwyODguMDA=)">
 <text x="42.43" y="243.49" text-anchor="end" style="font-size: 9.90px;fill: #536873; font-family: &quot;Source Sans 3&quot;;" textLength="4.92px" lengthAdjust="spacingAndGlyphs">0</text>
-<text x="42.43" y="183.27" text-anchor="end" style="font-size: 9.90px;fill: #536873; font-family: &quot;Source Sans 3&quot;;" textLength="9.84px" lengthAdjust="spacingAndGlyphs">20</text>
-<text x="42.43" y="123.05" text-anchor="end" style="font-size: 9.90px;fill: #536873; font-family: &quot;Source Sans 3&quot;;" textLength="9.84px" lengthAdjust="spacingAndGlyphs">40</text>
-<text x="42.43" y="62.83" text-anchor="end" style="font-size: 9.90px;fill: #536873; font-family: &quot;Source Sans 3&quot;;" textLength="9.84px" lengthAdjust="spacingAndGlyphs">60</text>
+<text x="42.43" y="183.35" text-anchor="end" style="font-size: 9.90px;fill: #536873; font-family: &quot;Source Sans 3&quot;;" textLength="9.84px" lengthAdjust="spacingAndGlyphs">20</text>
+<text x="42.43" y="123.21" text-anchor="end" style="font-size: 9.90px;fill: #536873; font-family: &quot;Source Sans 3&quot;;" textLength="9.84px" lengthAdjust="spacingAndGlyphs">40</text>
+<text x="42.43" y="63.07" text-anchor="end" style="font-size: 9.90px;fill: #536873; font-family: &quot;Source Sans 3&quot;;" textLength="9.84px" lengthAdjust="spacingAndGlyphs">60</text>
 <text x="69.04" y="251.66" text-anchor="middle" style="font-size: 9.90px;fill: #536873; font-family: &quot;Source Sans 3&quot;;">I сар</text>
 <text x="105.16" y="251.66" text-anchor="middle" style="font-size: 9.90px;fill: #536873; font-family: &quot;Source Sans 3&quot;;">II сар</text>
 <text x="141.28" y="251.66" text-anchor="middle" style="font-size: 9.90px;fill: #536873; font-family: &quot;Source Sans 3&quot;;">III сар</text>
@@ -217,8 +217,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <text x="394.14" y="251.66" text-anchor="middle" style="font-size: 9.90px;fill: #536873; font-family: &quot;Source Sans 3&quot;;">X сар</text>
 <text x="430.26" y="251.66" text-anchor="middle" style="font-size: 9.90px;fill: #536873; font-family: &quot;Source Sans 3&quot;;">XI сар</text>
 <text x="466.39" y="251.66" text-anchor="middle" style="font-size: 9.90px;fill: #536873; font-family: &quot;Source Sans 3&quot;;">XII сар</text>
-<text transform="translate(21.16,147.18) rotate(-90)" text-anchor="middle" style="font-size: 11.00px;fill: #183442; font-family: &quot;Source Sans 3&quot;;">Өдрийн дундаж нас баралт</text>
-<text x="13.95" y="39.69" style="font-size: 11.00px;fill: #536873; font-family: &quot;Source Sans 3&quot;;">Оргил: Арв. хоёр (50.6/өдөр); доод: Нэгдүгээр (45.1/өдөр)</text>
+<text transform="translate(21.16,147.18) rotate(-90.00)" text-anchor="middle" style="font-size: 11.00px;fill: #183442; font-family: &quot;Source Sans 3&quot;;">Өдрийн дундаж нас баралт</text>
+<text x="13.95" y="39.69" style="font-size: 11.00px;fill: #536873; font-family: &quot;Source Sans 3&quot;;">Оргил: Арв. хоёр (50.6/өдөр); доод: Нэгдүгээр (45.2/өдөр)</text>
 <text x="13.95" y="22.54" style="font-size: 13.20px; font-weight: bold;fill: #183442; font-family: &quot;Source Sans 3&quot;;">Өдрийн дундаж нас баралт, 95% итгэх интервалтай</text>
 <text x="13.95" y="271.96" style="font-size: 9.35px;fill: #536873; font-family: &quot;Source Sans 3&quot;;">Тасархай шугам = бүх сарын дундаж, 2016–2025</text>
 </g>

@@ -86,6 +86,17 @@
 </h2>
 <ul>
 <li>
+<code><a href="../reference/nso_variables.html">nso_variables()</a></code> no longer duplicates rows when Mongolian metadata repeats a code, and returns <code>NA</code> for labels that do not align with their codes instead of raising an error.</li>
+<li>
+<code>labels</code> in <code><a href="../reference/nso_data.html">nso_data()</a></code> now labels each dimension correctly when two dimensions of a table share a display name.</li>
+<li>Selecting one value twice, for example by its code and its label, no longer requests it twice, which could duplicate rows in large requests.</li>
+<li>
+<code><a href="../reference/nso_data.html">nso_data()</a></code> keeps the dimension and value columns when a query returns no observations.</li>
+<li>
+<code>nso_search(sector = )</code> rejects <code>NA</code> and vectors of several sectors. An empty string now means the whole catalogue there and in <code><a href="../reference/nso_itms_by_sector.html">nso_itms_by_sector()</a></code>, as in <code><a href="../reference/nso_subsectors.html">nso_subsectors()</a></code>.</li>
+<li>
+<code><a href="../reference/nso_metadata.html">nso_metadata()</a></code> and <code><a href="../reference/nso_metadata_search.html">nso_metadata_search()</a></code> accept records that give the unit, organization, sector or classification as plain text.</li>
+<li>
 <code><a href="../reference/nso_indicator_query.html">nso_indicator_query()</a></code> without <code>periods</code> now selects every source period; the previous default sent an <code>"all"</code> selection that failed on fetch.</li>
 <li>
 <code><a href="../reference/nso_package.html">nso_package()</a></code> raises <code>mongolstats_offline_error</code> in offline mode instead of dropping every table with a warning. With <code>strict = TRUE</code> the error now has class <code>mongolstats_package_error</code> plus the package classes of the first failure (such as <code>mongolstats_http_error</code> or <code>mongolstats_selection_error</code>), rather than always <code>mongolstats_http_error</code>. Results keep a <code>tbl_id</code> column even when empty.</li>

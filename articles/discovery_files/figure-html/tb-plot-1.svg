@@ -176,7 +176,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <text x='380.22' y='323.66' text-anchor='middle' style='font-size: 9.90px;fill: #536873; font-family: "Source Sans 3";' textLength='19.69px' lengthAdjust='spacingAndGlyphs'>2023</text>
 <text x='424.23' y='323.66' text-anchor='middle' style='font-size: 9.90px;fill: #536873; font-family: "Source Sans 3";' textLength='19.69px' lengthAdjust='spacingAndGlyphs'>2024</text>
 <text x='468.25' y='323.66' text-anchor='middle' style='font-size: 9.90px;fill: #536873; font-family: "Source Sans 3";' textLength='19.69px' lengthAdjust='spacingAndGlyphs'>2025</text>
-<text transform='translate(21.16,183.18) rotate(-90)' text-anchor='middle' style='font-size: 11.00px;fill: #183442; font-family: "Source Sans 3";' textLength='113.88px' lengthAdjust='spacingAndGlyphs'>Notifications per 100,000</text>
+<text transform='translate(21.16,183.18) rotate(-90.00)' text-anchor='middle' style='font-size: 11.00px;fill: #183442; font-family: "Source Sans 3";' textLength='113.88px' lengthAdjust='spacingAndGlyphs'>Notifications per 100,000</text>
 <text x='13.95' y='39.69' style='font-size: 11.00px;fill: #536873; font-family: "Source Sans 3";' textLength='320.34px' lengthAdjust='spacingAndGlyphs'>Reported cases per 100,000 population, with 95% confidence intervals</text>
 <text x='13.95' y='22.54' style='font-size: 13.20px; font-weight: bold;fill: #183442; font-family: "Source Sans 3";' textLength='220.97px' lengthAdjust='spacingAndGlyphs'>Tuberculosis Notifications in Mongolia</text>
 <text x='13.95' y='343.96' style='font-size: 9.35px;fill: #536873; font-family: "Source Sans 3";' textLength='276.70px' lengthAdjust='spacingAndGlyphs'>Source: NSO Mongolia, DT_NSO_2100_035V1 and DT_NSO_0300_002V1</text>

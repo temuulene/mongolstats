@@ -138,6 +138,12 @@
     "kind": "html"
   },
   {
+    "id": "05915e2c85d03b4fa035",
+    "source": "{1} in {2} now labels each dimension correctly when two dimensions of a table share a display name.",
+    "page": "news/index.html",
+    "kind": "html"
+  },
+  {
     "id": "05ad8903a5a9efc48623",
     "source": "A tibble with one row per table and the columns {1} (catalogue folder), {2}, {3}, {4} and {5} (English and Mongolian titles), {6} and {7} (first and last period), {8} (when NSO last updated the table, as recorded in the index) and {9} (same as {10}).",
     "page": "reference/nso_tables.html",
@@ -873,6 +879,12 @@
     "id": "1851e69514139d5f52b4",
     "source": "{1}. Health Statistics by District: A Caution{2}{3}",
     "page": "articles/ub-health-environment.html",
+    "kind": "html"
+  },
+  {
+    "id": "189969391cc6c74ba395",
+    "source": "Selecting one value twice, for example by its code and its label, no longer requests it twice, which could duplicate rows in large requests.",
+    "page": "news/index.html",
     "kind": "html"
   },
   {
@@ -4590,6 +4602,12 @@
     "kind": "html"
   },
   {
+    "id": "8781378acc23aee53f2e",
+    "source": "{1} and {2} accept records that give the unit, organization, sector or classification as plain text.",
+    "page": "news/index.html",
+    "kind": "html"
+  },
+  {
     "id": "8787bdab47b7f99d511c",
     "source": "Filters the table catalogue to the tables in a given sector or sub-sector, as returned by {1} or {2}, including the tables in its sub-folders.",
     "page": "reference/nso_itms_by_sector.html",
@@ -6333,6 +6351,12 @@
     "id": "ba01b0ef7d2904cd8a10",
     "source": "Monthly Distribution{1}{2}",
     "page": "articles/mortality-analysis.html",
+    "kind": "html"
+  },
+  {
+    "id": "ba1ce8c9944bcb868073",
+    "source": "{1} no longer duplicates rows when Mongolian metadata repeats a code, and returns {2} for labels that do not align with their codes instead of raising an error.",
+    "page": "news/index.html",
     "kind": "html"
   },
   {
@@ -8172,6 +8196,12 @@
     "kind": "figure"
   },
   {
+    "id": "f412c3a9ecea1b9eeb92",
+    "source": "{1} keeps the dimension and value columns when a query returns no observations.",
+    "page": "news/index.html",
+    "kind": "html"
+  },
+  {
     "id": "f4145f02b2a7a867722b",
     "source": "Create a PXWeb query object",
     "page": "reference/nso_query.html",
@@ -8451,6 +8481,12 @@
     "id": "fc799da2088d4e67e848",
     "source": "Developers",
     "page": "index.html",
+    "kind": "html"
+  },
+  {
+    "id": "fc923e28b42cb1f1651f",
+    "source": "{1} rejects {2} and vectors of several sectors. An empty string now means the whole catalogue there and in {3}, as in {4}.",
+    "page": "news/index.html",
     "kind": "html"
   },
   {

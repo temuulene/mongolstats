@@ -85,6 +85,14 @@
 <h2 class="pkg-version" data-toc-text="development version" id="mongolstats-development-version">mongolstats (хөгжүүлэлтийн хувилбар)<a class="anchor" aria-label="Хэсгийн холбоос" href="#mongolstats-development-version"></a>
 </h2>
 <ul>
+<li>Монгол мета өгөгдөл код давтсан ч <code><a href="../reference/nso_variables.html">nso_variables()</a></code> мөр давхардуулахаа болив. Кодтойгоо таарахгүй нэрийг алдаа өгөхийн оронд <code>NA</code> болгон буцаана.</li>
+<li>Хүснэгтийн хоёр хэмжээс ижил нэртэй үед <code><a href="../reference/nso_data.html">nso_data()</a></code>-ийн <code>labels</code> тохиргоо одоо хэмжээс бүрийг зөв нэрлэнэ.</li>
+<li>Нэг утгыг хоёр удаа, жишээ нь кодоор нь болон нэрээр нь сонгоход түүнийг хоёр удаа хүсэхээ болив. Энэ нь том хүсэлтэд мөр давхардуулж болзошгүй байсан.</li>
+<li>Асуулгад тохирох ажиглалт олдоогүй үед ч <code><a href="../reference/nso_data.html">nso_data()</a></code> хэмжээс болон утгын багануудыг хадгална.</li>
+<li>
+<code>nso_search(sector = )</code> нь <code>NA</code> болон хэд хэдэн салбарын векторыг хүлээж авахгүй. Хоосон тэмдэгт мөр одоо энд болон <code><a href="../reference/nso_itms_by_sector.html">nso_itms_by_sector()</a></code>-д <code><a href="../reference/nso_subsectors.html">nso_subsectors()</a></code>-ийн адил бүх каталогийг илэрхийлнэ.</li>
+<li>
+<code><a href="../reference/nso_metadata.html">nso_metadata()</a></code> болон <code><a href="../reference/nso_metadata_search.html">nso_metadata_search()</a></code> нь хэмжих нэгж, байгууллага, салбар эсвэл ангиллыг энгийн бичвэрээр өгсөн бүртгэлийг хүлээн авна.</li>
 <li>
 <code>periods</code>-гүй дуудсан <code><a href="../reference/nso_indicator_query.html">nso_indicator_query()</a></code> нь одоо эх сурвалжийн бүх үеийг сонгоно. Өмнөх анхны утга нь <code>"all"</code> сонголт илгээдэг байсан тул татах үед бүтэлгүйтдэг байв.</li>
 <li>

@@ -228,7 +228,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <text x='382.05' y='252.50' text-anchor='middle' style='font-size: 9.90px;fill: #536873; font-family: "Source Sans 3";' textLength='19.69px' lengthAdjust='spacingAndGlyphs'>2023</text>
 <text x='425.32' y='252.50' text-anchor='middle' style='font-size: 9.90px;fill: #536873; font-family: "Source Sans 3";' textLength='19.69px' lengthAdjust='spacingAndGlyphs'>2024</text>
 <text x='468.59' y='252.50' text-anchor='middle' style='font-size: 9.90px;fill: #536873; font-family: "Source Sans 3";' textLength='19.69px' lengthAdjust='spacingAndGlyphs'>2025</text>
-<text transform='translate(21.16,147.60) rotate(-90)' text-anchor='middle' style='font-size: 11.00px;fill: #183442; font-family: "Source Sans 3";' textLength='71.30px' lengthAdjust='spacingAndGlyphs'>Deaths per year</text>
+<text transform='translate(21.16,147.60) rotate(-90.00)' text-anchor='middle' style='font-size: 11.00px;fill: #183442; font-family: "Source Sans 3";' textLength='71.30px' lengthAdjust='spacingAndGlyphs'>Deaths per year</text>
 <text x='133.95' y='279.25' style='font-size: 9.90px;fill: #183442; font-family: "Source Sans 3";' textLength='25.05px' lengthAdjust='spacingAndGlyphs'>Cause</text>
 <line x1='135.68' y1='294.48' x2='149.51' y2='294.48' style='stroke-width: 2.13; stroke: #1B9E77; stroke-linecap: butt;' />
 <circle cx='142.59' cy='294.48' r='2.49' style='stroke-width: 0.71; stroke: #1B9E77; fill: #1B9E77;' />
