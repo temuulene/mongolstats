@@ -50,6 +50,7 @@ Authors:
 Other contributors:
 \itemize{
   \item National Statistics Office of Mongolia (Bundled statistical extracts; see inst/COPYRIGHTS) [copyright holder]
+  \item Adobe (Bundled plot fonts; see inst/COPYRIGHTS) [copyright holder]
 }
 
 }

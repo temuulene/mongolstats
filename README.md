@@ -12,7 +12,7 @@
 <!-- badges: start -->
 
 [![CRAN status](https://www.r-pkg.org/badges/version/mongolstats)](https://CRAN.R-project.org/package=mongolstats)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/license/mit/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/license/mit)
 [![R-CMD-check](https://github.com/temuulene/mongolstats/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/temuulene/mongolstats/actions/workflows/R-CMD-check.yaml)
 [![Lint and Coverage](https://github.com/temuulene/mongolstats/actions/workflows/lint-coverage.yaml/badge.svg)](https://github.com/temuulene/mongolstats/actions/workflows/lint-coverage.yaml)
 [![Codecov test coverage](https://codecov.io/gh/temuulene/mongolstats/graph/badge.svg)](https://app.codecov.io/gh/temuulene/mongolstats)

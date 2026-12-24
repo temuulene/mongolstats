@@ -1,7 +1,7 @@
 Package: mongolstats
 Type: Package
 Title: Tidy Access to Mongolian Official Statistics and Metadata
-Version: 0.4.0.9000
+Version: 0.4.1
 Authors@R:
     c(person(given = "Temuulen",
              family = "Enebish",
@@ -9,7 +9,10 @@ Authors@R:
              email = "temuulen@gmail.com"),
       person("National Statistics Office of Mongolia",
              role = "cph",
-             comment = "Bundled statistical extracts; see inst/COPYRIGHTS"))
+             comment = "Bundled statistical extracts; see inst/COPYRIGHTS"),
+      person("Adobe",
+             role = "cph",
+             comment = "Bundled plot fonts; see inst/COPYRIGHTS"))
 Description: A 'tidyverse'-friendly client for the public statistical services of
     the National Statistics Office of Mongolia <https://data.1212.mn/>. Discover
     tables and their dimensions, and fetch statistical data as 'tibble' data frames with
