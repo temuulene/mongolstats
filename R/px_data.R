@@ -315,12 +315,11 @@ nso_px_data <- function(
       class = c("mongolstats_invalid_response", "mongolstats_http_error")
     )
   }
-  if (length(dat) == 0) {
-    return(tibble::tibble())
-  }
-
   dim_names <- .px_dim_columns(cols)$name
   n_dim <- length(dim_names)
+  if (length(dat) == 0 && !n_dim) {
+    return(tibble::tibble())
+  }
 
   # Collect all keys into one row-major character matrix instead of binding
   # one small data frame per row (which dominated fetch time on large
@@ -338,7 +337,7 @@ nso_px_data <- function(
   }
   df <- if (n_dim) {
     key_mat <- matrix(
-      unlist(keys, use.names = FALSE),
+      as.character(unlist(keys, use.names = FALSE)),
       ncol = n_dim,
       byrow = TRUE
     )

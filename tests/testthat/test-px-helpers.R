@@ -154,3 +154,21 @@ test_that(".px_flatten_response treats missing values as NA", {
   )
   expect_equal(.px_flatten_response(out)$value, c(NA_real_, NA_real_))
 })
+
+test_that("a response without observations keeps its columns", {
+  columns <- list(
+    list(code = "A", text = "Sex", type = "d"),
+    list(code = "V", text = "V", type = "c")
+  )
+  empty <- .px_flatten_response(list(columns = columns, data = list()))
+  expect_named(empty, c("Sex", "value"))
+  expect_type(empty$Sex, "character")
+  expect_type(empty$value, "double")
+  # Empty and non-empty parts of a split request can be combined
+  full <- .px_flatten_response(list(
+    columns = columns,
+    data = list(list(key = list("0"), values = list("1")))
+  ))
+  expect_equal(nrow(dplyr::bind_rows(empty, full)), 1)
+  expect_equal(nrow(dplyr::bind_rows(nso_value_status(empty), nso_value_status(full))), 1)
+})

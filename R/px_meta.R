@@ -13,28 +13,20 @@ nso_px_variables <- function(tbl_id) {
   # One row per dimension value. `dim_code` is the join key across
   # languages: display names differ ("Sex" vs its Mongolian name) while the
   # dimension code is shared.
-  value_rows <- function(vars, label_col) {
-    out <- purrr::imap(vars, function(v, i) {
-      tibble::tibble(
-        dim_code = as.character(v$code %||% paste0("V", i)),
-        field = .px_first_nonempty(v$text, v$code, paste0("V", i)),
-        itm_id = .px_chr(v$values %||% character()),
-        label = .px_chr(v$valueTexts %||% character())
-      )
-    }) |>
-      dplyr::bind_rows()
-    names(out)[names(out) == "label"] <- label_col
-    out
-  }
-  out <- value_rows(meta_en$variables, "scr_eng")
-  if (nrow(out) && length(meta_mn$variables)) {
-    out_mn <- value_rows(meta_mn$variables, "scr_mn")
-    out_mn$field <- NULL
-    out <- dplyr::left_join(out, out_mn, by = c("dim_code", "itm_id"))
-  } else {
-    out$scr_mn <- NA_character_
-  }
-  out$dim_code <- NULL
+  vars_mn <- meta_mn$variables
+  codes_mn <- vapply(vars_mn, function(v) as.character(v$code %||% NA), character(1))
+  out <- purrr::imap(meta_en$variables, function(v, i) {
+    codes <- .px_chr(v$values %||% character())
+    labels <- .px_chr(v$valueTexts)
+    v_mn <- vars_mn[match(as.character(v$code %||% ""), codes_mn)][[1]]
+    tibble::tibble(
+      field = .px_first_nonempty(v$text, v$code, paste0("V", i)),
+      itm_id = codes,
+      scr_eng = if (length(labels) == length(codes)) labels else rep(NA_character_, length(codes)),
+      scr_mn = .px_lookup_labels(codes, .px_chr(v_mn$values), .px_chr(v_mn$valueTexts))
+    )
+  }) |>
+    dplyr::bind_rows()
   out$px_path <- row$px_path[1]
   out$px_file <- row$px_file[1]
   out

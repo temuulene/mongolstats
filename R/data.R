@@ -34,12 +34,14 @@
       .px_chr(meta_fetch$variables[[tv]]$values)
     )
   }
+  # Dimensions can share a display name; the data columns are then made
+  # unique ("Indicator", "Indicator.1"), see .px_dim_columns().
   col_by_code <- stats::setNames(
-    vapply(
+    make.unique(vapply(
       meta_fetch$variables,
       function(v) .px_first_nonempty(v$text, v$code, "") %||% "",
       character(1)
-    ),
+    )),
     vapply(
       meta_fetch$variables,
       function(v) as.character(v$code %||% ""),

@@ -1,5 +1,19 @@
 # mongolstats (development version)
 
+* `nso_variables()` no longer duplicates rows when Mongolian metadata repeats a
+  code, and returns `NA` for labels that do not align with their codes instead
+  of raising an error.
+* `labels` in `nso_data()` now labels each dimension correctly when two
+  dimensions of a table share a display name.
+* Selecting one value twice, for example by its code and its label, no longer
+  requests it twice, which could duplicate rows in large requests.
+* `nso_data()` keeps the dimension and value columns when a query returns no
+  observations.
+* `nso_search(sector = )` rejects `NA` and vectors of several sectors. An empty
+  string now means the whole catalogue there and in `nso_itms_by_sector()`, as
+  in `nso_subsectors()`.
+* `nso_metadata()` and `nso_metadata_search()` accept records that give the
+  unit, organization, sector or classification as plain text.
 * `nso_indicator_query()` without `periods` now selects every source period;
   the previous default sent an `"all"` selection that failed on fetch.
 * `nso_package()` raises `mongolstats_offline_error` in offline mode instead

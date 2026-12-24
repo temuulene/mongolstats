@@ -158,10 +158,14 @@ nso_metadata_search <- function(
       next
     }
     row <- entry$raw
-    org_id <- .nso_metadata_text(row$org_id %||% row$organization$id)
+    org_id <- .nso_metadata_text(
+      row$org_id %||% .nso_metadata_child(row$organization, "id")
+    )
     sector_value <- if (is.list(row$sector)) row$sector$id else row$sector
     sector_id <- .nso_metadata_text(
-      row$sector_id %||% row$sectors$id %||% sector_value
+      row$sector_id %||%
+        .nso_metadata_child(row$sectors, "id") %||%
+        sector_value
     )
     # The organization of a database browse is established by its request.
     if (!nzchar(query) && type == "database" && is.na(org_id)) {
@@ -425,6 +429,12 @@ nso_metadata_dictionary <- function(dictionary) {
   if (!nzchar(trimws(value))) NA_character_ else value
 }
 
+# A field of a nested record. The service sends some relations either as a
+# record or as plain text, and `$` fails on text.
+.nso_metadata_child <- function(value, field) {
+  if (is.list(value)) value[[field]]
+}
+
 .nso_metadata_logical <- function(value) {
   if (is.logical(value) && length(value) == 1L) value else NA
 }
@@ -584,14 +594,18 @@ nso_metadata_dictionary <- function(dictionary) {
   classifications <- raw$indicators_classifications %||% list()
   definitions <- unlist(
     lapply(classifications, function(x) {
-      lapply(x$classification$classificationCode, \(code) code$definition)
+      codes <- .nso_metadata_child(
+        .nso_metadata_child(x, "classification"),
+        "classificationCode"
+      )
+      lapply(codes, .nso_metadata_child, field = "definition")
     }),
     use.names = FALSE
   )
   yes_no <- all(
     c("\u0422\u0438\u0439\u043c", "\u04ae\u0433\u04af\u0439") %in% definitions
   )
-  currency <- .nso_metadata_text(raw$unit$name)
+  currency <- .nso_metadata_context_category(raw$unit)$name_mn
   if (
     yes_no &&
       !is.na(currency) &&
