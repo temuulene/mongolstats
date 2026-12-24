@@ -327,3 +327,93 @@ test_that("absolute NSO domain names retain scheduling and redirect protection",
   )
   expect_equal(attempts, 1L)
 })
+
+# Answers metadata and data requests for a two-dimension table and records
+# each request as "<method> <language>".
+local_table_server <- function(env = parent.frame()) {
+  sent <- new.env()
+  sent$log <- character()
+  sent$cookies <- character()
+  old <- as.list(.mongolstats_px_env)[c("idx", "cookies")]
+  .mongolstats_px_env$cookies <- NULL
+  .mongolstats_px_env$idx <- tibble::tibble(
+    px_path = "A", px_file = c("T1.px", "T2.px"), tbl_id = c("T1", "T2"),
+    tbl_eng_nm = c("One", "Two"), tbl_nm = NA_character_
+  )
+  withr::defer(
+    {
+      .mongolstats_px_env$idx <- old$idx
+      .mongolstats_px_env$cookies <- old$cookies
+    },
+    envir = env
+  )
+  dimension <- function(code, values, labels) {
+    list(code = code, text = code, values = values, valueTexts = labels)
+  }
+  testthat::local_mocked_bindings(
+    .nso_perform = function(req, path = NULL) {
+      post <- !is.null(req$body)
+      lang <- if (grepl("/mn/", req$url, fixed = TRUE)) "mn" else "en"
+      sent$log <- c(sent$log, paste(if (post) "POST" else "GET", lang))
+      if (post) {
+        sent$cookies <- c(sent$cookies, httr2::req_get_headers(req, "reveal")$Cookie)
+      }
+      body <- if (post) {
+        list(
+          columns = list(
+            list(code = "Sex", text = "Sex", type = "d"),
+            list(code = "Year", text = "Year", type = "d"),
+            list(code = "v", text = "v", type = "c")
+          ),
+          data = list(list(key = list("0", "0"), values = list("5")))
+        )
+      } else {
+        list(title = "One", variables = list(
+          dimension("Sex", list("0", "1"), list("Male", "Female")),
+          dimension("Year", list("0", "1"), list("2024", "2023"))
+        ))
+      }
+      httr2::response_json(headers = list(`Set-Cookie` = "rxid=abc; path=/"), body = body)
+    },
+    .package = "mongolstats", .env = env
+  )
+  sent
+}
+
+test_that("a labelled fetch requests each table description once", {
+  sent <- local_table_server()
+  out <- nso_data(
+    "T1", list(Sex = "Male", Year = nso_latest_periods("T1")),
+    labels = "both"
+  )
+  expect_equal(out$Sex_en, "Male")
+  expect_equal(out$Year, "2024")
+  expect_equal(sent$log, c("GET en", "POST en", "GET mn"))
+  # The description's cookie is sent with the data query
+  expect_equal(sent$cookies, "rxid=abc")
+})
+
+test_that("table descriptions are not kept between calls", {
+  sent <- local_table_server()
+  nso_data("T1", list(Year = "2024"))
+  nso_data("T1", list(Year = "2024"))
+  expect_equal(sent$log, rep(c("GET en", "POST en"), 2))
+  expect_null(.mongolstats_px_env$meta_in_use)
+  expect_error(nso_data("T1", list(Year = "1800")), class = "mongolstats_selection_error")
+  expect_null(.mongolstats_px_env$meta_in_use)
+})
+
+test_that("nso_package() reads a fresh description for every request", {
+  sent <- local_table_server()
+  request <- function(id) list(tbl_id = id, selections = list(Year = "2024"))
+  out <- nso_package(list(request("T1"), request("T1"), request("T2")), labels = "en")
+  expect_equal(out$tbl_id, c("T1", "T1", "T2"))
+  expect_equal(sent$log, rep(c("GET en", "POST en"), 3))
+})
+
+test_that("an unreadable table description leaves no session cookie behind", {
+  sent <- local_table_server()
+  local_mocked_bindings(.nso_perform = function(...) httr2::response(body = charToRaw("<html>")))
+  expect_error(.px_meta("A", "T1.px", "en"))
+  expect_null(.mongolstats_px_env$cookies)
+})

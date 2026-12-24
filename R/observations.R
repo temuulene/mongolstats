@@ -2,7 +2,9 @@
   raw <- as.character(values)
   value <- suppressWarnings(as.numeric(raw))
   observed <- is.finite(value)
-  missing <- is.na(raw) | !nzchar(trimws(raw))
+  missing <- is.na(raw)
+  text <- !missing & !observed
+  missing[text] <- !nzchar(trimws(raw[text]))
   value[!observed] <- NA_real_
   tibble::tibble(
     value_raw = raw,

@@ -21,30 +21,38 @@
     # NA_character_ is the cached "server sets no cookie" sentinel
     return(if (is.na(hit)) NULL else hit)
   }
-  cookie <- NULL
-  seeded <- FALSE
-  try(
-    {
-      seed <- .nso_request(.px_url(paths, px_file, lang = lang)) |>
-        .nso_perform()
-      seeded <- TRUE
-      setck <- tryCatch(
-        httr2::resp_header(seed, "set-cookie"),
-        error = function(e) NULL
-      )
-      if (!is.null(setck) && is.character(setck) && length(setck)) {
-        rx <- regmatches(setck, regexpr("rxid=[^;]+", setck))
-        if (length(rx) && nzchar(rx[1])) cookie <- rx[1]
-      }
-    },
-    silent = TRUE
-  )
   # Only cache when the seed request succeeded; a failed GET should not
   # pin "no cookie" for the whole session.
-  if (seeded) {
-    .mongolstats_px_env$cookies[[key]] <- cookie %||% NA_character_
+  try(
+    .nso_request(.px_url(paths, px_file, lang = lang)) |>
+      .nso_perform() |>
+      .px_keep_session_cookie(lang),
+    silent = TRUE
+  )
+  hit <- .mongolstats_px_env$cookies[[key]]
+  if (is.null(hit) || is.na(hit)) NULL else hit
+}
+
+# Remember the newest session cookie of a table response, or that the server
+# sets none.
+.px_keep_session_cookie <- function(resp, lang = .px_lang()) {
+  key <- .px_cookie_key(lang)
+  header <- tryCatch(
+    httr2::resp_header(resp, "set-cookie"),
+    error = function(e) NULL
+  )
+  cookie <- if (is.character(header) && length(header)) {
+    regmatches(header, regexpr("rxid=[^;]+", header))
   }
-  cookie
+  if (is.null(.mongolstats_px_env$cookies)) {
+    .mongolstats_px_env$cookies <- list()
+  }
+  if (length(cookie)) {
+    .mongolstats_px_env$cookies[[key]] <- cookie[1]
+  } else if (is.null(.mongolstats_px_env$cookies[[key]])) {
+    .mongolstats_px_env$cookies[[key]] <- NA_character_
+  }
+  invisible(NULL)
 }
 
 .px_clear_session_cookie <- function(lang = .px_lang()) {
@@ -324,7 +332,7 @@ nso_px_data <- function(
   # Collect all keys into one row-major character matrix instead of binding
   # one small data frame per row (which dominated fetch time on large
   # tables).
-  keys <- lapply(dat, function(d) as.character(unlist(d$key)))
+  keys <- lapply(dat, function(d) unlist(d$key, use.names = FALSE))
   bad <- which(lengths(keys) != n_dim)
   if (length(bad)) {
     cli_abort(

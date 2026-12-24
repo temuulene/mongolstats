@@ -54,7 +54,23 @@
   url <- .px_url(paths, table, lang = lang)
   res <- .nso_perform(.nso_request(url))
   txt <- .px_strip_bom(httr2::resp_body_string(res))
-  jsonlite::parse_json(txt, simplifyVector = FALSE)
+  meta <- jsonlite::parse_json(txt, simplifyVector = FALSE)
+  # A valid response also carries the session cookie that data queries need
+  .px_keep_session_cookie(res, lang)
+  meta
+}
+
+# Evaluate `code`, requesting each table's metadata at most once. Every
+# request waits its turn in the shared schedule, and fetching labelled data
+# reads the same metadata for the selections and again for the labels. Use it
+# around one fetch only: a new period shifts the positional time codes, so
+# metadata must not outlive the data it describes.
+.px_reuse_meta <- function(code) {
+  if (is.null(.mongolstats_px_env$meta_in_use)) {
+    .mongolstats_px_env$meta_in_use <- new.env(parent = emptyenv())
+    on.exit(.mongolstats_px_env$meta_in_use <- NULL, add = TRUE)
+  }
+  force(code)
 }
 
 # Internal cached wrappers
@@ -70,6 +86,19 @@
 }
 
 .px_meta_cached <- function(paths, table, lang = .px_lang()) {
+  in_use <- .mongolstats_px_env$meta_in_use
+  if (is.null(in_use)) {
+    return(.px_meta_stored(paths, table, lang))
+  }
+  key <- paste(c(.px_base_url(), .px_db(), lang, paths, table), collapse = "\r")
+  if (is.null(in_use[[key]])) {
+    in_use[[key]] <- .px_meta_stored(paths, table, lang)
+  }
+  in_use[[key]]
+}
+
+# Table metadata from the disk cache when it is enabled, else the server.
+.px_meta_stored <- function(paths, table, lang) {
   if (
     isTRUE(.mongolstats_cache_env$enabled) &&
       !is.null(.mongolstats_cache_env$px_meta_memo)
