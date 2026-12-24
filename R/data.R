@@ -151,19 +151,23 @@ nso_data <- function(
   }
   labels <- match.arg(labels)
   check_tbl_id(tbl_id)
-  check_selections(selections)
-  out <- nso_px_data(
-    tbl_id,
-    selections = selections,
-    lang = .px_lang(),
-    include_raw = include_raw,
-    value_name = value_name
-  )
-  tryCatch(.px_add_labels(out, tbl_id, which = labels), error = function(e) {
-    e$nso_manifest <- .nso_manifest(
-      failures = list(.nso_fetch_failure(e, tbl_id, selections, out, "labels"))
+  # `selections` is evaluated in here, so nso_latest_periods() in a selection
+  # shares its metadata request too
+  .px_reuse_meta({
+    check_selections(selections)
+    out <- nso_px_data(
+      tbl_id,
+      selections = selections,
+      lang = .px_lang(),
+      include_raw = include_raw,
+      value_name = value_name
     )
-    stop(e)
+    tryCatch(.px_add_labels(out, tbl_id, which = labels), error = function(e) {
+      e$nso_manifest <- .nso_manifest(
+        failures = list(.nso_fetch_failure(e, tbl_id, selections, out, "labels"))
+      )
+      stop(e)
+    })
   })
 }
 
@@ -378,7 +382,7 @@ utils::globalVariables("fetch")
   # Labelling is inside the tryCatch too: a failed metadata request for
   # labels must mark this table as failed, not abort the whole batch.
   tryCatch(
-    {
+    .px_reuse_meta({
       df <- nso_px_data(
         tbl,
         selections = r$selections,
@@ -388,7 +392,7 @@ utils::globalVariables("fetch")
       )
       df$tbl_id <- rep(tbl, nrow(df))
       .px_add_labels(df, tbl, which = labels)
-    },
+    }),
     error = function(e) {
       structure(
         list(

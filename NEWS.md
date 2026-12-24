@@ -44,6 +44,12 @@
   explicit source/fallback coverage and conservative discrete funnel screening.
 * Added reusable teaching helpers, offline analytical regression checks and
   a maintainer warning log for website builds.
+* `nso_data()`, `nso_fetch()` and `nso_package()` no longer ask the server for the
+  same table description twice in one fetch, and take the session cookie from
+  that response. The first fetch with English labels in a session needs two
+  requests instead of four, so it waits less for request slots. The spacing
+  between requests is unchanged.
+* `nso_period_date()` is faster on long columns with repeated periods.
 
 # mongolstats 0.4.0
 

@@ -109,3 +109,9 @@ test_that("malformed PX fetches preserve the typed error and failure context", {
   expect_equal(failure$chunk_index, 1L)
   expect_length(failure$requests, 1L)
 })
+
+test_that("blank, missing and symbol values keep their status", {
+  out <- .nso_parse_values(c("1.5", "", "  ", NA, "..", "Inf"))
+  expect_equal(out$value_status, c("observed", "missing", "missing", "missing", "symbol", "symbol"))
+  expect_equal(out$value, c(1.5, rep(NA, 5)))
+})

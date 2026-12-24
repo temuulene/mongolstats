@@ -168,5 +168,7 @@ nso_period_date <- function(x) {
   if (!is.character(x)) {
     cli_abort("{.arg x} must be a character vector, not {.obj_type_friendly {x}}.")
   }
-  .px_parse_period(x)$date
+  # Observations repeat a few periods many times
+  labels <- unique(x)
+  .px_parse_period(labels)$date[match(x, labels)]
 }

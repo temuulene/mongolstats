@@ -139,3 +139,10 @@ test_that("periods fall back to codes when labels do not line up", {
   vars <- list(list(code = "Year", text = "Year", values = list("2024", "2025"), valueTexts = list("x")))
   expect_equal(.px_periods(vars)$label, c("2024", "2025"))
 })
+
+test_that("nso_period_date() keeps the order of repeated labels", {
+  x <- c("2024-2", "2024-1", NA, "2024-2", "Total")
+  expect_equal(nso_period_date(x), as.Date(c("2024-02-01", "2024-01-01", NA, "2024-02-01", NA)))
+  quarters <- c("2024-2", "2024-1", "2024-2")
+  expect_equal(nso_period_date(quarters), as.Date(c("2024-04-01", "2024-01-01", "2024-04-01")))
+})
